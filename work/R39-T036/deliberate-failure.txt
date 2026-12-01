@@ -1,0 +1,9 @@
+test_drinks (test_example.TestItems) ... ok
+test_food (test_example.TestItems) ... ok
+test_quote_in_category_is_safe (test_example.TestItems) ... ok
+test_unknown_category (test_example.TestItems) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
