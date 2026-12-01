@@ -1,0 +1,20 @@
+Input: 'drink'
+Baseline: ['coffee', 'tea']
+Extracted: ['coffee', 'tea']
+Equivalent: True
+
+Input: 'food'
+Baseline: ['rice']
+Extracted: ['rice']
+Equivalent: True
+
+Input: 'unknown'
+Baseline: []
+Extracted: []
+Equivalent: True
+
+Input: "drink' OR '1'='1"
+Baseline: []
+Extracted: []
+Equivalent: True
+

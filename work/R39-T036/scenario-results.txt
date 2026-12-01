@@ -1,0 +1,12 @@
+NORMAL (fresh process)
+Expected: ['coffee', 'tea']
+Actual: ['coffee', 'tea']
+BOUNDARY (fresh process)
+Expected: []
+Actual: []
+QUOTE INPUT (fresh process)
+Expected: []
+Actual: []
+FAILURE (fresh process)
+Expected: ProgrammingError
+Actual: ProgrammingError
